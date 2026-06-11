@@ -16,6 +16,7 @@ const RootLayout = () => {
   if (data?.site_maintenance) return <MaintenancePage />;
   return (
     <>
+      {/* <TikTokPixel/> */}
       <SEO
         title={data?.site_name}
         description={data?.site_description}

@@ -19,6 +19,7 @@ export interface Setting {
   tax_rate: string;
   whatsup2: string;
   payment_cod: boolean
+  tiktok_pixel_id : string;
 }
 
 export interface Feature {
