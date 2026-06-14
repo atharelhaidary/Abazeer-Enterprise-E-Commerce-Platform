@@ -30,7 +30,6 @@ const Breadcrumb = () => {
         },
       ] as BreadcrumbItem[];
     });
-
     return [homeRoute, ...items];
   }, [matches]);
 

@@ -13,7 +13,6 @@ const PaymentMethods: React.FC<PaymentMethodsProps> = ({
 }) => {
   const { t } = useTranslation();
   const query = useGetWebsiteSettings();
-  console.log("q", query?.data);
   const hasCod = query?.data?.payment_cod;
   const filterWithoutCOD = paymentMethods?.filter(
     (item) => item?.type !== "cash_on_delivery"

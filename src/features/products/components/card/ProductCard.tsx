@@ -21,7 +21,6 @@ const ProductCard: React.FC<ProductCardProps> = memo(
   ({ product, className }) => {
     const { t } = useTranslation();
     const navigate = useNavigate();
-    console.log("product", product);
     const handleNavigate = useCallback(() => {
       navigate(`/products/${product.id}`);
     }, [navigate, product.id]);

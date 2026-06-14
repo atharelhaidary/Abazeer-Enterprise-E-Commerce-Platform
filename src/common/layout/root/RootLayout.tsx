@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import SEO from "@/common/components/seo/Seo";
 import MaintenancePage from "@/features/app-status/pages/maintenance/MaintenancePage";
 import CartQuantityComponent from "@/features/cart/components/CartQuantityComponent";
+import GoogleTracking from "@/common/components/ads/GoogleTracking";
 // const site_maintenance = true;
 const RootLayout = () => {
   const { pathname } = useLocation();
@@ -16,7 +17,7 @@ const RootLayout = () => {
   if (data?.site_maintenance) return <MaintenancePage />;
   return (
     <>
-      {/* <TikTokPixel/> */}
+      <GoogleTracking/>
       <SEO
         title={data?.site_name}
         description={data?.site_description}

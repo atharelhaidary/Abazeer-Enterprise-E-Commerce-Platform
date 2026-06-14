@@ -20,6 +20,8 @@ export interface Setting {
   whatsup2: string;
   payment_cod: boolean
   tiktok_pixel_id : string;
+  analytics_google_id : string;
+  google_tag_manager_id : string;
 }
 
 export interface Feature {
